@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Namkeen Store</title>
+    <link rel="stylesheet" href="proto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <div id="toast">Item Added to Cart!</div>
+
+    <header>
+        <div class="header-content">
+            <h1><i class="fas fa-utensils"></i> Royal Namkeen</h1>
+            <div class="cart-icon" onclick="toggleMiniCart()">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count" id="cartCount">0</span>
+            </div>
+        </div>
+    </header>
+
+    <div class="layout">
+        <main class="products" id="productContainer">
+            </main>
+    </div>
+
+    <aside class="mini-cart" id="miniCart">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <span class="close-cart" onclick="toggleMiniCart()">×</span>
+        </div>
+        <div id="cartItems" class="cart-items-container">
+            <p class="empty-msg">Your cart is empty.</p>
+        </div>
+        
+        <div class="cart-footer">
+            <div class="total">Total: <span id="totalPrice">₹0</span></div>
+            <button class="checkout">Checkout Now</button>
+        </div>
+    </aside>
+
+    <script src="pro.js"></script>
+</body>
+</html>
